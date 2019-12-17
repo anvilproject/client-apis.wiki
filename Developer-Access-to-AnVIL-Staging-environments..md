@@ -14,7 +14,7 @@ Example:
 
 # Contact gen3 
 
-* email <gen3 support contact here>
+* email `<gen3 support contact here>`
 * logon to https://staging.theanvil.io/  using the same gmail account
 * visit your gen3 profile, you should see at least one project you have access to
 
@@ -23,7 +23,7 @@ Example:
 
 # Adjust your API configuration
 
-* The production terra endpoint is https://api.firecloud.org,  for staging use <terra staging endpoint here>
+* The production terra endpoint is https://api.firecloud.org,  for staging use `<terra staging endpoint here>`
   * e.g. `$  fissfc --url <terra staging endpoint>`
 
 
