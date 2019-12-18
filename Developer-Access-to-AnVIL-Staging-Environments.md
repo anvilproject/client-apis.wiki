@@ -10,7 +10,7 @@ As an AnVIL developer, in order to test new functionality, I need simultaneous a
 * Link DCP & DCF Framework Services using the 'Log-In to Framework services' links
 
 Example:
-![image](https://user-images.githubusercontent.com/47808/71040372-512c3600-20db-11ea-8f69-68c801621b53.png)
+![image](https://user-images.githubusercontent.com/47808/71116410-f94c0880-2188-11ea-9ff2-864d112f36aa.png)
 
 # Contact gen3 
 
