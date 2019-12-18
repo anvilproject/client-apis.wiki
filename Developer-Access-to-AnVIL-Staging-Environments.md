@@ -6,7 +6,7 @@ As an AnVIL developer, in order to test new functionality, I need simultaneous a
 # Create terra identity
 
 * Browse to https://bvdp-saturn-dev.appspot.com/
-* Create new profile, using a gmail account different from the one you intend on using in production.
+* Create new profile, **using a gmail account different from the one you intend on using in production**
 * Link DCP & DCF Framework Services
 
 Example:
@@ -23,8 +23,8 @@ Example:
 
 # Adjust your API configuration
 
-* The production terra endpoint is https://api.firecloud.org,  for staging use `<terra staging endpoint here>`
-  * e.g. `$  fissfc --url <terra staging endpoint>`
+* The production terra endpoint is https://api.firecloud.org,  for staging use `https://firecloud-orchestration.dsde-dev.broadinstitute.org/`
+  * e.g. `$  fissfc --url https://firecloud-orchestration.dsde-dev.broadinstitute.org/`
 
 
 
